@@ -1,0 +1,33 @@
+{
+    "version": "0.2.68",
+    "description": "Find quantum-vulnerable and weak cryptography in code, keys and servers",
+    "homepage": "https://qshiftlabs.com",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/qshiftlabs/qshift/releases/download/v0.2.68/qshift_windows_amd64.zip",
+            "hash": "46408985cdbe771ac135f77339a0f7591690f9b2250eb6a40413d1925c79ebdb"
+        },
+        "arm64": {
+            "url": "https://github.com/qshiftlabs/qshift/releases/download/v0.2.68/qshift_windows_arm64.zip",
+            "hash": "e8915ea43614d56349641bbc3d28aedd9ac59be542a0b5f00e0b144a56578df2"
+        }
+    },
+    "bin": "qshift.exe",
+    "checkver": {
+        "github": "https://github.com/qshiftlabs/qshift"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/qshiftlabs/qshift/releases/download/v$version/qshift_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/qshiftlabs/qshift/releases/download/v$version/qshift_windows_arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}
